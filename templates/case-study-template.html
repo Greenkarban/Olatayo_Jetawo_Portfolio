@@ -40,9 +40,41 @@ h1 span{color:#168BC0!important}
 footer{background:#FFFFFF!important;border-top:1px solid #DCE4EC!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-</style></head>
-<body><header><div class="container"><nav><a class="logo" href="../index.html">Olatayo Jetawo.</a><a class="nav-back" href="../index.html#work">← Back to selected work</a></nav></div></header>
-<main class="container"><div class="hero"><div class="eyebrow">[Company / Product Area]</div><h1>[Outcome-oriented case-study headline]</h1><p class="lead">[A concise summary of the problem, product and intended value. Do not claim outcomes that have not been verified.]</p><div class="meta"><span>[Role]</span><span>[Product area]</span><span>[Period, if appropriate]</span></div></div><section><div class="content"><div class="label">Context</div><h2>[What problem or opportunity did this address?]</h2><p>[Describe the business and user context, using only verified information.]</p></div></section>
+</style>
+
+<!-- Portfolio Theme System -->
+<script>
+  (function () {
+    try {
+      const savedTheme = localStorage.getItem("olatayo-portfolio-theme");
+      document.documentElement.setAttribute(
+        "data-theme",
+        savedTheme === "dark" ? "dark" : "light"
+      );
+    } catch (error) {
+      document.documentElement.setAttribute("data-theme", "light");
+    }
+  })();
+</script>
+
+<link rel="stylesheet" href="../assets/css/theme.css">
+<script src="../assets/js/theme.js" defer></script>
+
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="../index.html">Olatayo Jetawo.</a>
+      <div style="display:flex;align-items:center;gap:18px;">
+        <a class="nav-back" href="../index.html#work">← Back to selected work</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+          🌙 Dark
+        </button>
+      </div>
+    </nav>
+  </div>
+</header><main class="container"><div class="hero"><div class="eyebrow">[Company / Product Area]</div><h1>[Outcome-oriented case-study headline]</h1><p class="lead">[A concise summary of the problem, product and intended value. Do not claim outcomes that have not been verified.]</p><div class="meta"><span>[Role]</span><span>[Product area]</span><span>[Period, if appropriate]</span></div></div><section><div class="content"><div class="label">Context</div><h2>[What problem or opportunity did this address?]</h2><p>[Describe the business and user context, using only verified information.]</p></div></section>
 <section><div class="content"><div class="label">Approach</div><h2>[How did you approach the problem?]</h2><p>[Explain discovery, product strategy, requirements, prioritisation and delivery.]</p></div></section>
 <section><div class="label">Product visuals</div><h2>Inside the product</h2><p>[Explain what the screenshots demonstrate.]</p><div class="gallery"><div class="visual-placeholder"><strong>[Screenshot 1]</strong><span>Replace with a real, redacted product screenshot</span></div><div class="visual-placeholder"><strong>[Screenshot 2]</strong><span>Replace with a real, redacted product screenshot</span></div></div></section>
 <section><div class="content"><div class="label">Outcomes and learning</div><h2>[What changed?]</h2><p>[Use verified outcomes and measurable evidence. If unavailable, state that evidence is pending.]</p></div></section></main>
