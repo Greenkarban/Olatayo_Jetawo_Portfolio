@@ -40,8 +40,39 @@ h1 span{color:#168BC0!important}
 footer{background:#FFFFFF!important;border-top:1px solid #DCE4EC!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-</style></head>
-<body><header><div class="container"><nav><a class="logo" href="../index.html">Olatayo Jetawo.</a><a class="nav-back" href="../index.html#work">← Back to selected work</a></nav></div></header>
+</style>
+<!-- Portfolio Theme System -->
+<script>
+  (function () {
+    try {
+      const savedTheme = localStorage.getItem("olatayo-portfolio-theme");
+      document.documentElement.setAttribute(
+        "data-theme",
+        savedTheme === "dark" ? "dark" : "light"
+      );
+    } catch (error) {
+      document.documentElement.setAttribute("data-theme", "light");
+    }
+  })();
+</script>
+
+<link rel="stylesheet" href="../assets/css/theme.css">
+<script src="../assets/js/theme.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="../index.html">Olatayo Jetawo.</a>
+      <div style="display:flex;align-items:center;gap:18px;">
+        <a class="nav-back" href="../index.html#work">← Back to selected work</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+          🌙 Dark
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
 <main class="container"><div class="hero"><div class="eyebrow">VendorCredit · Operational excellence</div><h1>Bringing clarity, ownership and accountability to operational work.</h1><p class="lead">Designed and built an internal task-management tool to improve operational work allocation, ownership, workflow visibility and accountability.</p><div class="meta"><span>Internal product</span><span>Workflow management</span><span>Product design & build</span></div></div><section><div class="content"><div class="label">The opportunity</div><h2>Make operational work visible, owned and accountable.</h2><p>The tool was designed and built to improve how operational work is allocated, assigned ownership, tracked through workflows and made visible to the people responsible for delivery.</p><p class="note"><strong>Case-study status:</strong> This page captures the confirmed project purpose. The original operating model, detailed feature set, user groups, delivery approach, adoption evidence and measurable outcomes will be added after the supporting material is assembled.</p></div></section>
 <section><div class="content"><div class="label">Product intent</div><h2>What the product set out to improve</h2><ul><li>Operational work allocation and distribution.</li><li>Clear ownership and responsibility for tasks.</li><li>Workflow visibility and progress tracking.</li><li>Accountability for follow-through and completion.</li></ul><p>These are the confirmed objectives supplied for this portfolio entry. Specific workflows and capabilities will be documented only after validating them against the product screens and requirements.</p></div></section>
 <section><div class="label">Inside the product</div><h2>Product screens and workflow</h2><p>The gallery below is ready for genuine, redacted product screenshots. Add each image to <code>../assets/images/projects/task-management/</code>, then replace the placeholder with the image markup described in <code>SCREENSHOT-GUIDE.md</code>.</p><div class="gallery"><div class="visual-placeholder"><strong>Task overview / dashboard</strong><span>Screenshot to be added</span></div><div class="visual-placeholder"><strong>Task assignment and ownership</strong><span>Screenshot to be added</span></div><div class="visual-placeholder"><strong>Workflow / status view</strong><span>Screenshot to be added</span></div><div class="visual-placeholder"><strong>Task details / accountability</strong><span>Screenshot to be added</span></div></div></section>
