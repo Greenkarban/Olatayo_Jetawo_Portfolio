@@ -59,6 +59,12 @@ h1, h2, h3, h4, h5, h6,
   color: var(--text) !important;
 }
 
+/* Preserve white text on dark project hero sections */
+.hero[style*="background"] h1,
+.hero[style*="background"] h2 {
+  color: #FFFFFF !important;
+}
+
 p, li,
 .intro, .lead, .subtitle,
 .section-intro, .muted,
