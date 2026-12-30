@@ -107,7 +107,7 @@ footer {
 .gallery figure,
 .meta div,
 .panel,
-.note {
+ {
   background: var(--surface) !important;
   color: #FFFFFF !important;
   border-color: var(--line) !important;
@@ -131,10 +131,30 @@ footer {
 .gallery figcaption,
 .meta div,
 .panel p,
-.note {
+{
   color: #FFFFFF !important;
 }
+/* Warning and human-oversight callouts */
 
+.note-warning {
+  background: #FFF2E5 !important;
+  color: #70431F !important;
+  border-left: 4px solid var(--orange) !important;
+}
+
+.note-warning strong {
+  color: #70431F !important;
+}
+
+html[data-theme="dark"] .note-warning {
+  background: #3B3327 !important;
+  color: #FFE0B2 !important;
+  border-left-color: var(--orange) !important;
+}
+
+html[data-theme="dark"] .note-warning strong {
+  color: #FFE0B2 !important;
+}
 .featured-ai-card {
   background: linear-gradient(135deg, var(--surface), var(--surface-raised)) !important;
 }
