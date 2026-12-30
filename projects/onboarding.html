@@ -303,14 +303,39 @@ footer{background:#FFFFFF!important;border-top:1px solid #DCE4EC!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 </style>
+
+<!-- Portfolio Theme System -->
+<script>
+  (function () {
+    try {
+      const savedTheme = localStorage.getItem("olatayo-portfolio-theme");
+      document.documentElement.setAttribute(
+        "data-theme",
+        savedTheme === "dark" ? "dark" : "light"
+      );
+    } catch (error) {
+      document.documentElement.setAttribute("data-theme", "light");
+    }
+  })();
+</script>
+
+<link rel="stylesheet" href="../assets/css/theme.css">
+<script src="../assets/js/theme.js" defer></script>
+
 </head>
+  
 
 <body>
 
-  <nav class="nav">
-    <div class="brand">OLATAYO JETAWO</div>
+<nav class="nav">
+  <div class="brand">OLATAYO JETAWO</div>
+  <div style="display:flex;align-items:center;gap:18px;">
     <a href="../index.html">← Back to portfolio</a>
-  </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+      🌙 Dark
+    </button>
+  </div>
+</nav>
 
   <header class="hero">
     <div class="eyebrow">Product transformation · Customer experience · Fintech</div>

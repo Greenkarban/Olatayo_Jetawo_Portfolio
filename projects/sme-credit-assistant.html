@@ -40,11 +40,44 @@ h1 span{color:#168BC0!important}
 footer{background:#FFFFFF!important;border-top:1px solid #DCE4EC!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-</style></head>
-<body><header><div class="container"><nav><a class="logo" href="../index.html">Olatayo Jetawo.</a><a class="nav-back" href="../index.html#work">← Back to selected work</a></nav></div></header>
+</style>
+
+<!-- Portfolio Theme System -->
+<script>
+  (function () {
+    try {
+      const savedTheme = localStorage.getItem("olatayo-portfolio-theme");
+      document.documentElement.setAttribute(
+        "data-theme",
+        savedTheme === "dark" ? "dark" : "light"
+      );
+    } catch (error) {
+      document.documentElement.setAttribute("data-theme", "light");
+    }
+  })();
+</script>
+
+<link rel="stylesheet" href="../assets/css/theme.css">
+<script src="../assets/js/theme.js" defer></script>
+
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="../index.html">Olatayo Jetawo.</a>
+      <div style="display:flex;align-items:center;gap:18px;">
+        <a class="nav-back" href="../index.html#work">← Back to selected work</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+          🌙 Dark
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
 <main class="container"><div class="hero"><div class="eyebrow">Featured AI product · ChatGPT plugin · SME credit risk</div><h1>Turning complex SME credit evidence into structured analyst insight.</h1><p class="lead">An AI-powered SME credit analysis assistant built within ChatGPT to help credit analysts review application documents, analyse financial and bank transaction data, assess repayment capacity, check supplied policy requirements and prepare evidence-led draft credit memos.</p><div class="meta"><span>AI / LLM product</span><span>ChatGPT plugin</span><span>Credit risk operations</span><span>Human-in-the-loop</span></div></div><section><div class="content"><div class="label">The problem</div><h2>SME credit reviews require analysts to connect evidence across multiple documents.</h2><p>Credit analysts may need to review borrower profiles, management accounts, financial statements, bank transaction data and applicable policy requirements. The challenge is not simply extracting information; it is reconciling sources, identifying gaps, assessing cash-flow evidence and producing a defensible assessment trail.</p><p>The assistant was designed to support this analytical workflow while keeping the human credit analyst responsible for validation and decisions.</p></div></section>
 <section><div class="content"><div class="label">Product solution</div><h2>An evidence-led workflow inside ChatGPT.</h2><p>The SME Credit Analysis Assistant is a ChatGPT plugin that supports a structured review of SME loan applications and supporting documents. It works from the files supplied for the assessment and produces draft analysis for human review.</p><ul><li><strong>Document intake and completeness:</strong> identify the borrower, facility request, documents received, periods covered and missing or incomplete evidence.</li><li><strong>Financial analysis:</strong> review financial statements and management accounts, calculate ratios only when the required inputs are available, and show formulas, sources and assumptions.</li><li><strong>Bank transaction analysis:</strong> analyse activity by month and distinguish likely trading receipts from possible internal transfers, reversals and other credits requiring verification.</li><li><strong>Revenue reconciliation:</strong> compare bank activity with management-account revenue and explain timing, classification and evidence limitations.</li><li><strong>Repayment capacity:</strong> assess cash-flow evidence and calculate DSCR only when defensible cash-flow and debt-service inputs are available.</li><li><strong>Policy checks:</strong> compare findings against the supplied policy, identify outstanding evidence and avoid inventing thresholds.</li><li><strong>Draft credit memo:</strong> organise findings, risks, missing information and analyst questions into a structured report.</li></ul></div></section>
-<section><div class="content"><div class="label">Trust, safety and human oversight</div><h2>AI supports the analyst. It does not make the credit decision.</h2><p>The product is explicitly bounded as an analytical support tool. It must not approve, decline, price, restructure or recommend disbursement of a facility. Material findings should be traceable to source documents and relevant rows, transactions, periods or line items.</p><p>It separates facts, calculations, assumptions, hypotheses and items where the evidence is insufficient. It also avoids treating every bank credit as revenue, avoids labelling unusual activity as fraud without evidence, and states “Unable to conclude” when the supplied information does not support a reliable finding.</p><p class="note"><strong>Human-in-the-loop control:</strong> the output is a draft for credit analyst validation. Authorised people retain responsibility for all lending decisions.</p></div></section>
+<section><div class="content"><div class="label">Trust, safety and human oversight</div><h2>AI supports the analyst. It does not make the credit decision.</h2><p>The product is explicitly bounded as an analytical support tool. It must not approve, decline, price, restructure or recommend disbursement of a facility. Material findings should be traceable to source documents and relevant rows, transactions, periods or line items.</p><p>It separates facts, calculations, assumptions, hypotheses and items where the evidence is insufficient. It also avoids treating every bank credit as revenue, avoids labelling unusual activity as fraud without evidence, and states “Unable to conclude” when the supplied information does not support a reliable finding.</p><p class="note note-warning"><strong>Human-in-the-loop control:</strong> the output is a draft for credit analyst validation. Authorised people retain responsibility for all lending decisions.</p></div></section>
 <section><div class="content"><div class="label">Access and demonstration</div><h2>Explore the product case study</h2><p>This assistant was developed as a private ChatGPT plugin. A public, visitor-accessible launch URL is not currently available, so this portfolio page documents the product and its workflow rather than linking visitors to a private installation.</p><p>Once a shareable ChatGPT app/plugin link or an approved public demo is available, add it here. Do not use an internal <code>plugin://</code> invocation link as a public website URL.</p></div></section>
 <section><div class="label">Product walkthrough</div><h2>Inside the SME Credit Assistant</h2><p>Use genuine screenshots of the plugin experience here. Recommended sequence: plugin entry point, document checklist, evidence-led analysis, bank transaction review, and draft credit memo. Replace these placeholders with redacted screenshots as they become available.</p><div class="gallery"><div class="visual-placeholder"><strong>Plugin / assistant entry point</strong><span>Screenshot to be added</span></div><div class="visual-placeholder"><strong>Document checklist and intake</strong><span>Screenshot to be added</span></div><div class="visual-placeholder"><strong>Financial and bank analysis</strong><span>Screenshot to be added</span></div><div class="visual-placeholder"><strong>Draft credit assessment report</strong><span>Screenshot to be added</span></div></div></section>
 <section><div class="content"><div class="label">Product design principles</div><h2>Evidence before conclusions.</h2><ul><li>Use only the supplied application files and applicable policy materials.</li><li>Make material findings traceable to source evidence.</li><li>Show calculations, inputs, periods and assumptions transparently.</li><li>Do not silently reconcile discrepancies or invent missing facts.</li><li>Protect borrower and account information by minimising unnecessary personal data in outputs.</li><li>Flag suspicious or unusual activity for human investigation rather than asserting fraud.</li></ul></div></section>

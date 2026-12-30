@@ -1,0 +1,246 @@
+
+/* Olatayo Jetawo Portfolio — Shared Theme System */
+
+:root {
+  color-scheme: light;
+
+  --bg: #FFFFFF;
+  --surface: #102B4E;
+  --surface-raised: #173B63;
+  --text: #172B43;
+  --muted: #586B80;
+  --blue: #168BC0;
+  --lime: #16834A;
+  --line: #DCE4EC;
+  --navy: #102B4E;
+  --orange: #F28C28;
+  --sky: #DDF2FC;
+  --green: #16834A;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #101D30;
+  --surface: #203B5B;
+  --surface-raised: #294969;
+  --text: #F4F7FB;
+  --muted: #C2D0E0;
+  --blue: #75C9F0;
+  --lime: #75D6A0;
+  --line: #405875;
+  --navy: #203B5B;
+  --orange: #FFB15C;
+  --sky: #294969;
+  --green: #75D6A0;
+}
+
+/* Core page colours */
+
+html,
+body {
+  background: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+body {
+  transition: background-color .25s ease, color .25s ease;
+}
+
+header,
+.site-header {
+  background: var(--bg) !important;
+  border-color: var(--line) !important;
+}
+.nav-back { color: var(--muted) !important; }
+
+h1, h2, h3, h4, h5, h6,
+.logo {
+  color: var(--text) !important;
+}
+
+/* Preserve white text on dark project hero sections */
+.hero[style*="background"] h1,
+.hero[style*="background"] h2 {
+  color: #FFFFFF !important;
+}
+
+p, li,
+.intro, .lead, .subtitle,
+.section-intro, .muted,
+.about-copy {
+  color: var(--muted) !important;
+}
+
+a {
+  color: var(--blue);
+}
+
+footer {
+  background: var(--bg) !important;
+  color: var(--muted) !important;
+  border-color: var(--line) !important;
+}
+
+/* Labels and highlights */
+
+.eyebrow,
+.section-label,
+.label,
+.project-company {
+  color: var(--green) !important;
+}
+
+.metric,
+.impact strong,
+.project-impact {
+  color: var(--blue) !important;
+}
+
+/* Dark navy cards */
+
+.impact,
+.project,
+.featured-ai-card,
+.featured-ai-aside,
+.contact,
+.gallery figure,
+.panel
+ {
+  background: var(--surface) !important;
+  color: #FFFFFF !important;
+  border-color: var(--line) !important;
+}
+
+.impact h3,
+.impact h4,
+.project h4,
+.featured-ai-card h2,
+.featured-ai-aside strong,
+.contact h2,
+.panel h3 {
+  color: #FFFFFF !important;
+}
+
+.impact p,
+.project p,
+.featured-ai-card p,
+.featured-ai-aside p,
+.gallery figcaption,
+.panel p
+{
+  color: #FFFFFF !important;
+}
+/* Warning and human-oversight callouts */
+
+.note-warning {
+  background: #FFF2E5 !important;
+  color: #70431F !important;
+  border-left: 4px solid var(--orange) !important;
+}
+
+.note-warning strong {
+  color: #70431F !important;
+}
+
+html[data-theme="dark"] .note-warning {
+  background: #3B3327 !important;
+  color: #FFE0B2 !important;
+  border-left-color: var(--orange) !important;
+}
+
+html[data-theme="dark"] .note-warning strong {
+  color: #FFE0B2 !important;
+}
+.featured-ai-card {
+  background: linear-gradient(135deg, var(--surface), var(--surface-raised)) !important;
+}
+
+.featured-ai-aside {
+  background: var(--surface-raised) !important;
+}
+
+/* Light blue panels */
+
+.visual-placeholder {
+  background: var(--sky) !important;
+  color: var(--text) !important;
+  border-color: var(--blue) !important;
+}
+
+.visual-placeholder strong {
+  color: var(--text) !important;
+}
+
+/* Embedded Finance showcase */
+
+.showcase figure {
+  background: var(--surface) !important;
+  color: #FFFFFF !important;
+  border-color: var(--line) !important;
+}
+
+.showcase figcaption,
+.showcase figcaption strong,
+.showcase figcaption span {
+  color: #FFFFFF !important;
+}
+
+/* Buttons */
+
+.button,
+.button.primary {
+  background: var(--green) !important;
+  color: #FFFFFF !important;
+  border-color: var(--green) !important;
+}
+
+.button.secondary {
+  background: transparent !important;
+  color: var(--green) !important;
+  border-color: var(--green) !important;
+}
+
+/* Navigation theme switch */
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 42px;
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: #FFFFFF;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: var(--surface-raised);
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+@media (max-width: 650px) {
+  .theme-toggle {
+    padding: 7px 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
