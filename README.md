@@ -1,9 +1,9 @@
 # Olatayo Jetawo
-### Product & Programme Leader
+### Senior Product Manager | Product & Programme Leader
 
-**I build products. I lead programmes. I turn complexity into growth.**
+**I lead business programmes, shape product strategy and execution, and connect delivery to measurable business impact.**
 
-Welcome to my professional portfolio. I'm a product and programme leader with 8+ years of experience building SAAS, B2B products, leading complex initiatives, and transforming business operations.
+Welcome to my professional portfolio. I'm a product leader with 8+ years of experience leading programmes across business growth, process transformation, automation, investments, compliance, customer onboarding and insurance, and translating them into product strategies, roadmaps and launches.
 
 My work sits at the intersection of product strategy, programme delivery, technology, and business performance. I enjoy turning ambiguous business challenges into practical solutions that deliver measurable value for customers and organisations.
 
@@ -55,8 +55,23 @@ I'm always interested in conversations about product leadership, fintech innovat
 
 - **Email:** [Olatayojet@outlook.com](mailto:Olatayojet@outlook.com)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/olatayo-jetawo/)
-- **GitHub:** [greenkarban](https://github.com/Olatayo_Jetawo_Potfolio)
+- **GitHub:** [olatayo-jetawo](https://github.com/olatayo-jetawo)
+- **Portfolio:** [Olatayo Jetawo](https://olatayo-jetawo.github.io/Olatayo_Jetawo_Portfolio/)
 
 ---
 
 *Thanks for visiting. This portfolio is a work in progress, with more project stories and insights coming soon.*
+
+
+## Phase 2 additions
+
+- Featured AI SME Credit Assistant case study: `projects/sme-credit-assistant.html`
+- Internal Task Management Tool case study: `projects/task-management.html`
+- Reusable case-study starter: `templates/case-study-template.html`
+- Screenshot upload and implementation instructions: `SCREENSHOT-GUIDE.md`
+
+All screenshot folders are placeholders until genuine, approved and redacted product images are added.
+
+
+## Résumé download
+Upload your PDF résumé to `assets/docs/Olatayo_Jetawo_Resume.pdf`. The homepage download links already point to this location.
