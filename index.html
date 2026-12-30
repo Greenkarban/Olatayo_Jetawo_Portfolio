@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Olatayo Jetawo — Senior Product Manager and Product Leader building fintech products, platform capabilities and business transformation.">
-  <meta name="theme-color" content="#090d18">
+  <meta name="theme-color" content="#FFFFFF">
   <title>Olatayo Jetawo | Product Leadership & Fintech</title>
   <style>
     :root {
@@ -156,6 +156,29 @@
     }
     .impact p { margin: 0; color: var(--muted); font-size: 14px; }
 
+    .featured-ai { padding: 8px 0 54px; }
+    .featured-ai-card {
+      display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(240px, .75fr);
+      gap: 28px; align-items: center; padding: clamp(25px, 4vw, 42px);
+      background: linear-gradient(135deg, #14243b, #101827 72%);
+      border: 1px solid #65a8ff55; border-radius: 16px;
+    }
+    .featured-ai-card h2 { margin: 10px 0 14px; font-size: clamp(27px, 3.6vw, 38px); }
+    .featured-ai-card p { color: var(--muted); margin: 0; max-width: 680px; }
+    .featured-ai-meta { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+    .featured-ai-meta span { padding:6px 10px; border:1px solid var(--line); border-radius:999px; color:var(--muted); font-size:12px; }
+    .featured-ai-aside { padding:22px; border-radius:12px; background:#090d1870; border:1px solid var(--line); }
+    .featured-ai-aside strong { display:block; color:var(--lime); font-size:14px; margin-bottom:8px; }
+    .featured-ai-aside p { font-size:13px; }
+    .visual-placeholder {
+      min-height: 190px; display:flex; flex-direction:column; align-items:center; justify-content:center;
+      gap:9px; padding:24px; text-align:center; border:1px dashed #71809a80; border-radius:12px;
+      background:linear-gradient(145deg,#121d30,#0c1321); color:var(--muted);
+    }
+    .visual-placeholder strong { color:var(--text); font-size:14px; }
+    .visual-placeholder span { font-size:12px; }
+    @media (max-width: 900px) { .featured-ai-card { grid-template-columns:1fr; } }
+
     .company-group + .company-group { margin-top: 54px; }
     .company-heading {
       display: flex;
@@ -277,7 +300,40 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: .01ms !important; }
     }
-  </style>
+  
+/* Phase 2 visual refresh: light editorial theme */
+:root{--bg:#FFFFFF;--surface:#102B4E;--surface-raised:#173B63;--text:#172B43;--muted:#586B80;--blue:#55B8E8;--lime:#16834A;--line:#DCE4EC;--container:1100px;--navy:#102B4E;--orange:#F28C28;--sky:#DDF2FC;--green:#16834A}
+html,body{background:#FFFFFF!important;color:#172B43!important}
+body{background:#FFFFFF!important}
+.site-header,header{background:#FFFFFF!important;border-bottom:1px solid #DCE4EC!important}
+.logo,h1,h2,h3,h4{color:#102B4E}
+.nav-links,.nav-back,footer{color:#586B80!important}
+.eyebrow,.section-label,.label,.project-company{color:#16834A!important;font-weight:800!important}
+h1 span{color:#168BC0!important}
+.intro,.lead,.section-intro,.about-copy,p{color:#586B80}
+.button{background:#16834A!important;color:#FFFFFF!important;border:1px solid #16834A!important}
+.button.secondary{background:#FFFFFF!important;color:#16834A!important;border:1px solid #16834A!important}
+.text-link,.nav-links a:hover{color:#16834A!important;font-weight:800}
+.impact,.project,.featured-ai-card,.featured-ai-aside,.contact,.note,.gallery figure{background:#102B4E!important;color:#FFFFFF!important;border:1px solid #DCE4EC!important;box-shadow:0 8px 24px rgba(16,43,78,.08)}
+.impact strong,.featured-ai-aside strong,.project-impact{color:#73C9F0!important}
+.impact p,.project p,.featured-ai-card p,.featured-ai-aside p,.gallery figcaption,.note,p{color:inherit}
+.project h4,.featured-ai-card h2,.contact h2{color:#FFFFFF!important}
+.project-company{color:#F5A04C!important}
+.project .text-link,.featured-ai-card .text-link{color:#8DDBA9!important}
+.project:nth-child(3n+2){border-top:4px solid #55B8E8!important}
+.project:nth-child(3n){border-top:4px solid #F28C28!important}
+.featured-ai-card{background:linear-gradient(135deg,#102B4E,#173B63)!important;border:1px solid #55B8E8!important}
+.featured-ai-aside{background:#173B63!important}
+.featured-ai-meta span,.meta span{color:#DCEBFA!important;border-color:#7892AC!important}
+.visual-placeholder{background:#EAF6FC!important;border:1px dashed #55B8E8!important;color:#315D78!important}
+.visual-placeholder strong{color:#102B4E!important}
+.gallery img{background:#F3F7FA!important}
+.note{border-left:4px solid #F28C28!important;background:#FFF2E5!important;color:#70431F!important}
+.company-rule{background:#DCE4EC!important}
+footer{background:#FFFFFF!important;border-top:1px solid #DCE4EC!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+</style>
 </head>
 <body>
   <header class="site-header">
@@ -286,6 +342,7 @@
         <a class="logo" href="#">Olatayo Jetawo.</a>
         <div class="nav-links">
           <a href="#work">Selected work</a>
+          <a href="assets/docs/Olatayo_Jetawo_Resume.pdf" class="nav-resume" target="_blank" rel="noopener">Download résumé ↓</a>
           <a href="#about">About</a>
           <a href="#contact">Contact</a>
         </div>
@@ -300,18 +357,38 @@
           <div class="eyebrow">Product Strategy · Platform Products · Programme Leadership</div>
           <h1>I build products.<br>I lead programmes.<br><span>I turn complexity into growth.</span></h1>
           <p class="intro">
-            I'm Olatayo Jetawo, a product leader with 8+ years of experience
-            building fintech, Platform and SaaS products, leading complex initiatives,
-            and translating business challenges into practical technology solutions.
+            I'm Olatayo Jetawo, a product leader with 8+ years of experience leading business programmes and translating strategic priorities into scalable products. I connect product strategy and execution to measurable commercial outcomes, operational efficiency, customer experience and business growth.
           </p>
           <div class="actions">
             <a class="button" href="#work">Explore my work ↗</a>
             <a class="button secondary" href="#contact">Let's connect</a>
+            <a class="button secondary" href="assets/docs/Olatayo_Jetawo_Resume.pdf" target="_blank" rel="noopener">Download résumé ↓</a>
           </div>
         </div>
         <div class="portrait-wrap">
           <img class="portrait" src="assets/images/olatayo-jetawo.webp" alt="Portrait of Olatayo Jetawo">
         </div>
+      </div>
+    </section>
+
+    <section class="featured-ai container" aria-labelledby="featured-ai-title">
+      <div class="section-label">Featured AI product</div>
+      <div class="featured-ai-card">
+        <div>
+          <div class="eyebrow">AI · LLM product · Credit risk operations</div>
+          <h2 id="featured-ai-title">AI SME Credit Assistant</h2>
+          <p>An evidence-led SME credit analysis assistant built as a ChatGPT plugin to help credit analysts review application documents, analyse financial and bank transaction data, assess repayment capacity, check supplied policy requirements and prepare structured draft credit memos for human validation.</p>
+          <div class="featured-ai-meta">
+            <span>Document intelligence</span><span>Financial analysis</span><span>Transaction review</span><span>Human-in-the-loop</span>
+          </div>
+          <div class="actions">
+            <a class="button" href="projects/sme-credit-assistant.html">Explore AI product ↗</a>
+          </div>
+        </div>
+        <aside class="featured-ai-aside">
+          <strong>Designed for analyst support — not automated credit decisions</strong>
+          <p>The assistant makes findings traceable to source evidence, highlights missing information and explicitly leaves approval, decline and other lending decisions to authorised people.</p>
+        </aside>
       </div>
     </section>
 
@@ -322,22 +399,23 @@
       </div>
       <div class="impact-grid">
         <div class="impact">
+          <strong>₦80bn+</strong>
+          <p>Portfolio transaction volume across VendorCredit products since I joined the business.</p>
+        </div>
+        <div class="impact">
           <strong>₦30bn+</strong>
-          <p>Transaction volume recorded during my tenure leading the product team, from February 2026.</p>
+          <p>Cumulative embedded finance transaction volume through the Bumpa and Konga integrations since launch.</p>
         </div>
         <div class="impact">
           <strong>₦1bn+</strong>
-          <p>Weekly repayments by a merchant using the headless finance API.</p>
+          <p>Current weekly embedded finance transaction volume through Bumpa and Konga.</p>
         </div>
         <div class="impact">
-          <strong>2 models</strong>
-          <p>Embedded finance integration models: widget and headless API.</p>
-        </div>
-        <div class="impact">
-          <strong>End-to-end</strong>
-          <p>Product strategy, delivery, partner integration, and programme leadership.</p>
+          <strong>₦15bn+</strong>
+          <p>Funding facilitated through the EnatonHill multi-lender integration.</p>
         </div>
       </div>
+      <p class="section-intro" style="margin-top:14px;font-size:12px">All VendorCredit figures shown are transaction-volume or funding metrics, not revenue.</p>
     </section>
 
     <section class="container" id="work" aria-labelledby="work-title">
@@ -359,6 +437,7 @@
             <h4>01. Embedded Finance</h4>
             <p>Widget and headless API lending experiences that help partners embed financing into their platforms.</p>
             <a class="text-link" href="projects/embedded-finance.html">Explore case study ↗</a>
+            <a class="text-link" href="https://finco.vendorcredit.ng/" target="_blank" rel="noopener">View product ↗</a>
           </article>
           <article class="project">
             <span class="project-company">Lending infrastructure</span>
@@ -383,12 +462,19 @@
             <h4>05. Onboarding Optimization</h4>
             <p>Improving onboarding journeys and addressing friction across the customer experience.</p>
             <a class="text-link" href="projects/onboarding.html">Explore case study ↗</a>
+            <a class="text-link" href="https://app.vendorcredit.ng/" target="_blank" rel="noopener">View platform ↗</a>
           </article>
           <article class="project">
             <span class="project-company">Compliance · AML/CFT · KYC/KYB</span>
             <h4>06. AML/CFT Automation &amp; Risk-Based Onboarding</h4>
             <p>Automating blacklist screening during onboarding and applying the CBN three-tiered KYC/KYB approach across Credit and Investment journeys.</p>
             <span class="coming-soon">Case study in development</span>
+          </article>
+          <article class="project">
+            <span class="project-company">Operational excellence · Workflow management</span>
+            <h4>07. Internal Task Management Tool</h4>
+            <p>Designed and built an internal task-management tool to improve operational work allocation, ownership, workflow visibility and accountability.</p>
+            <a class="text-link" href="projects/task-management.html">Explore case study ↗</a>
           </article>
         </div>
       </div>
@@ -406,6 +492,7 @@
             <p>Improving reconciliation efficiency through process analysis and technology delivery.</p>
             <strong class="project-impact">40–60% efficiency improvement</strong>
             <a class="text-link" href="projects/osldigital_ledger%20revamp.html">Explore case study ↗</a>
+            <a class="text-link" href="https://www.osl.com/en/download" target="_blank" rel="noopener">OSL app downloads ↗</a>
           </article>
           <article class="project">
             <span class="project-company">AI &amp; automation</span>
@@ -429,12 +516,7 @@
       <div class="section-label">A little about me</div>
       <h2>Strategy meets execution.</h2>
       <p class="about-copy">
-        I work at the intersection of product, technology, and business.
-        I translate complex problems into clear strategies and actionable
-        requirements, align cross-functional teams, and lead initiatives
-        from discovery through delivery and measurement.
-        My experience spans fintech, lending, payments, APIs, SaaS,
-        and business transformation.
+        I lead programmes spanning business growth, process transformation, automation, investments, compliance, customer onboarding and insurance. I translate these priorities into product strategies, initiatives, roadmaps and launches, working across Engineering, Design, Operations, Risk, Compliance, Finance and external partners. I focus on measurable business impact: commercial outcomes, transaction volumes, operational efficiency, customer experience and scalable operations.
       </p>
     </section>
 
