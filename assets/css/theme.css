@@ -105,7 +105,6 @@ footer {
 .featured-ai-aside,
 .contact,
 .gallery figure,
-.meta div,
 .panel,
  {
   background: var(--surface) !important;
@@ -129,7 +128,6 @@ footer {
 .featured-ai-card p,
 .featured-ai-aside p,
 .gallery figcaption,
-.meta div,
 .panel p,
 {
   color: #FFFFFF !important;
