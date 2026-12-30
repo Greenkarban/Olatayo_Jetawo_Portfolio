@@ -94,7 +94,40 @@
       .meta, .grid { grid-template-columns: 1fr; }
       h1 { letter-spacing: -2px; }
     }
-  </style>
+  
+/* Phase 2 visual refresh: light editorial theme */
+:root{--bg:#FFFFFF;--surface:#102B4E;--surface-raised:#173B63;--text:#172B43;--muted:#586B80;--blue:#55B8E8;--lime:#16834A;--line:#DCE4EC;--container:1100px;--navy:#102B4E;--orange:#F28C28;--sky:#DDF2FC;--green:#16834A}
+html,body{background:#FFFFFF!important;color:#172B43!important}
+body{background:#FFFFFF!important}
+.site-header,header{background:#FFFFFF!important;border-bottom:1px solid #DCE4EC!important}
+.logo,h1,h2,h3,h4{color:#102B4E}
+.nav-links,.nav-back,footer{color:#586B80!important}
+.eyebrow,.section-label,.label,.project-company{color:#16834A!important;font-weight:800!important}
+h1 span{color:#168BC0!important}
+.intro,.lead,.section-intro,.about-copy,p{color:#586B80}
+.button{background:#16834A!important;color:#FFFFFF!important;border:1px solid #16834A!important}
+.button.secondary{background:#FFFFFF!important;color:#16834A!important;border:1px solid #16834A!important}
+.text-link,.nav-links a:hover{color:#16834A!important;font-weight:800}
+.impact,.project,.featured-ai-card,.featured-ai-aside,.contact,.note,.gallery figure{background:#102B4E!important;color:#FFFFFF!important;border:1px solid #DCE4EC!important;box-shadow:0 8px 24px rgba(16,43,78,.08)}
+.impact strong,.featured-ai-aside strong,.project-impact{color:#73C9F0!important}
+.impact p,.project p,.featured-ai-card p,.featured-ai-aside p,.gallery figcaption,.note,p{color:inherit}
+.project h4,.featured-ai-card h2,.contact h2{color:#FFFFFF!important}
+.project-company{color:#F5A04C!important}
+.project .text-link,.featured-ai-card .text-link{color:#8DDBA9!important}
+.project:nth-child(3n+2){border-top:4px solid #55B8E8!important}
+.project:nth-child(3n){border-top:4px solid #F28C28!important}
+.featured-ai-card{background:linear-gradient(135deg,#102B4E,#173B63)!important;border:1px solid #55B8E8!important}
+.featured-ai-aside{background:#173B63!important}
+.featured-ai-meta span,.meta span{color:#DCEBFA!important;border-color:#7892AC!important}
+.visual-placeholder{background:#EAF6FC!important;border:1px dashed #55B8E8!important;color:#315D78!important}
+.visual-placeholder strong{color:#102B4E!important}
+.gallery img{background:#F3F7FA!important}
+.note{border-left:4px solid #F28C28!important;background:#FFF2E5!important;color:#70431F!important}
+.company-rule{background:#DCE4EC!important}
+footer{background:#FFFFFF!important;border-top:1px solid #DCE4EC!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+</style>
   
 .showcase {
   display: grid;
@@ -270,8 +303,7 @@
 
   <div class="showcase">
     <figure>
-      <img src="../assets/embedded-finance-widget.png"
-           alt="Embedded finance widget interface">
+      <div class="visual-placeholder" role="img" aria-label="Screenshot pending: Embedded Finance Widget"><strong>Screenshot to be added</strong><span>Upload embedded-finance-widget.png to assets/images/projects/embedded-finance/</span></div>
       <figcaption>
         <strong>Embedded Finance Widget</strong>
         <span>Partner-integrated lending experience.</span>
@@ -279,8 +311,7 @@
     </figure>
 
     <figure>
-      <img src="../assets/loan-application.png"
-           alt="Customer loan application journey">
+      <div class="visual-placeholder" role="img" aria-label="Screenshot pending: Loan Application Journey"><strong>Screenshot to be added</strong><span>Upload loan-application.png to assets/images/projects/embedded-finance/</span></div>
       <figcaption>
         <strong>Loan Application Journey</strong>
         <span>Customer-facing financing experience.</span>
@@ -288,8 +319,7 @@
     </figure>
 
     <figure>
-      <img src="../assets/loan-offer.png"
-           alt="Loan offer interface">
+      <div class="visual-placeholder" role="img" aria-label="Screenshot pending: Loan Offer Experience"><strong>Screenshot to be added</strong><span>Upload loan-offer.png to assets/images/projects/embedded-finance/</span></div>
       <figcaption>
         <strong>Loan Offer Experience</strong>
         <span>Presentation of financing options.</span>
@@ -297,8 +327,7 @@
     </figure>
 
     <figure>
-      <img src="../assets/headless-api.png"
-           alt="Headless API integration">
+      <div class="visual-placeholder" role="img" aria-label="Screenshot pending: Headless API Integration"><strong>Screenshot to be added</strong><span>Upload headless-api.png to assets/images/projects/embedded-finance/</span></div>
       <figcaption>
         <strong>Headless API Integration</strong>
         <span>Flexible integration for partner platforms.</span>
@@ -372,6 +401,7 @@
     </div>
   </section>
 
+<section class="product-links" style="padding:2rem 0"><div class="container"><h2>Explore the live product</h2><p>See the embedded finance experience and partner-facing product entry point.</p><p><a href="https://finco.vendorcredit.ng/" target="_blank" rel="noopener">Visit VendorCredit Embedded Finance ↗</a></p></div></section>
 </main>
 
 <footer>
