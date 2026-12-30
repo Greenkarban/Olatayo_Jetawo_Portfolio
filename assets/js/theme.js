@@ -19,7 +19,7 @@
     if (button) {
       const isDark = theme === "dark";
 
-      button.innerHTML = isDark ? "☀️ Light" : "🌙 Dark";
+     button.textContent = isDark ? "☀️ Light" : "🌙 Dark";
       button.setAttribute(
         "aria-label",
         isDark ? "Switch to light mode" : "Switch to dark mode"
