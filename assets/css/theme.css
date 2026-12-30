@@ -244,3 +244,12 @@ html[data-theme="dark"] .note-warning strong {
     scroll-behavior: auto !important;
   }
 }
+
+/* Fix text visibility in project metadata cards */
+.meta div {
+  color: #FFFFFF !important;
+}
+
+.meta strong {
+  color: var(--blue) !important;
+}
