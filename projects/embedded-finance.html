@@ -94,7 +94,55 @@
       .meta, .grid { grid-template-columns: 1fr; }
       h1 { letter-spacing: -2px; }
     }
-  
+
+    /* Embedded Finance Product Showcase */
+
+.showcase {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.showcase figure {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+
+.showcase img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #F3F7FA;
+}
+
+.showcase figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px;
+  line-height: 1.5;
+}
+
+.showcase figcaption strong {
+  display: block;
+}
+
+.showcase figcaption span {
+  display: block;
+}
+
+@media (max-width: 650px) {
+  .showcase {
+    grid-template-columns: 1fr;
+  }
+}
+    
 /* Phase 2 visual refresh: light editorial theme */
 :root{--bg:#FFFFFF;--surface:#102B4E;--surface-raised:#173B63;--text:#172B43;--muted:#586B80;--blue:#55B8E8;--lime:#16834A;--line:#DCE4EC;--container:1100px;--navy:#102B4E;--orange:#F28C28;--sky:#DDF2FC;--green:#16834A}
 html,body{background:#FFFFFF!important;color:#172B43!important}
