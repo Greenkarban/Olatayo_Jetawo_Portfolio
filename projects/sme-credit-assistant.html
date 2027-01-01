@@ -1,72 +1,310 @@
+
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="AI SME Credit Assistant — Olatayo Jetawo product case study."><title>AI SME Credit Assistant | Olatayo Jetawo</title><style>
-:root{--bg:#090d18;--surface:#111a2b;--surface-raised:#151f32;--text:#f5f7ff;--muted:#a5b0c4;--blue:#65a8ff;--lime:#c4f36b;--line:#ffffff18;--container:1040px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.7}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.container{width:min(var(--container),90%);margin-inline:auto}
-header{padding:20px 0;border-bottom:1px solid var(--line)}nav{display:flex;justify-content:space-between;gap:18px;align-items:center}.logo{font-weight:800;letter-spacing:.4px}.nav-back{color:var(--muted);font-size:14px}.hero{padding:76px 0 48px}.eyebrow,.label{color:var(--lime);text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:700}.hero h1{font-size:clamp(38px,6vw,62px);line-height:1.08;letter-spacing:-2px;max-width:850px;margin:18px 0}.lead{font-size:18px;color:var(--muted);max-width:820px}.meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.meta span{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 11px}
-section{padding:38px 0;border-top:1px solid var(--line)}h2{font-size:clamp(25px,4vw,36px);line-height:1.2;letter-spacing:-.8px;margin:10px 0 16px}h3{font-size:19px;margin:0 0 10px}p{color:var(--muted)}.content{max-width:820px}.note{padding:18px 20px;background:var(--surface);border-left:3px solid var(--blue);border-radius:0 9px 9px 0;color:var(--muted)}
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}.gallery figure{margin:0;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px}.gallery img{width:100%;height:auto;max-height:480px;object-fit:contain;background:#080c14;border-radius:7px}.gallery figcaption{padding:11px 4px 3px;color:var(--muted);font-size:13px}.visual-placeholder{min-height:210px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;border:1px dashed #71809a80;border-radius:12px;background:linear-gradient(145deg,#121d30,#0c1321);color:var(--muted)}.visual-placeholder strong{color:var(--text);font-size:14px}.visual-placeholder span{font-size:12px;margin-top:6px}
-footer{margin-top:45px;padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.button{display:inline-flex;margin-top:20px;padding:11px 16px;background:var(--lime);color:#10151c;border-radius:7px;font-weight:700;font-size:13px}
-@media(max-width:680px){.container{width:88%}.hero{padding:52px 0 35px}.gallery{grid-template-columns:1fr}.lead{font-size:16px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI SME Credit Analysis Assistant — an evidence-led credit analysis product by Olatayo Jetawo.">
+  <title>AI SME Credit Assistant | Olatayo Jetawo</title>
 
-/* Phase 2 visual refresh: light editorial theme */
-:root{--bg:#FFFFFF;--surface:#102B4E;--surface-raised:#173B63;--text:#172B43;--muted:#586B80;--blue:#55B8E8;--lime:#16834A;--line:#DCE4EC;--container:1100px;--navy:#102B4E;--orange:#F28C28;--sky:#DDF2FC;--green:#16834A}
-html,body{background:#FFFFFF!important;color:#172B43!important}
-body{background:#FFFFFF!important}
-.site-header,header{background:#FFFFFF!important;border-bottom:1px solid #DCE4EC!important}
-.logo,h1,h2,h3,h4{color:#102B4E}
-.nav-links,.nav-back,footer{color:#586B80!important}
-.eyebrow,.section-label,.label,.project-company{color:#16834A!important;font-weight:800!important}
-h1 span{color:#168BC0!important}
-.intro,.lead,.section-intro,.about-copy,p{color:#586B80}
-.button{background:#16834A!important;color:#FFFFFF!important;border:1px solid #16834A!important}
-.button.secondary{background:#FFFFFF!important;color:#16834A!important;border:1px solid #16834A!important}
-.text-link,.nav-links a:hover{color:#16834A!important;font-weight:800}
-.impact,.project,.featured-ai-card,.featured-ai-aside,.contact,.note,.gallery figure{background:#102B4E!important;color:#FFFFFF!important;border:1px solid #DCE4EC!important;box-shadow:0 8px 24px rgba(16,43,78,.08)}
-.impact strong,.featured-ai-aside strong,.project-impact{color:#73C9F0!important}
-.impact p,.project p,.featured-ai-card p,.featured-ai-aside p,.gallery figcaption,.note,p{color:inherit}
-.project h4,.featured-ai-card h2,.contact h2{color:#FFFFFF!important}
-.project-company{color:#F5A04C!important}
-.project .text-link,.featured-ai-card .text-link{color:#8DDBA9!important}
-.project:nth-child(3n+2){border-top:4px solid #55B8E8!important}
-.project:nth-child(3n){border-top:4px solid #F28C28!important}
-.featured-ai-card{background:linear-gradient(135deg,#102B4E,#173B63)!important;border:1px solid #55B8E8!important}
-.featured-ai-aside{background:#173B63!important}
-.featured-ai-meta span,.meta span{color:#DCEBFA!important;border-color:#7892AC!important}
-.visual-placeholder{background:#EAF6FC!important;border:1px dashed #55B8E8!important;color:#315D78!important}
-.visual-placeholder strong{color:#102B4E!important}
-.gallery img{background:#F3F7FA!important}
-.note{border-left:4px solid #F28C28!important;background:#FFF2E5!important;color:#70431F!important}
-.company-rule{background:#DCE4EC!important}
-footer{background:#FFFFFF!important;border-top:1px solid #DCE4EC!important}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-</style>
-
-<!-- Portfolio Theme System -->
-<script>
-  (function () {
-    try {
-      const savedTheme = localStorage.getItem("olatayo-portfolio-theme");
-      document.documentElement.setAttribute(
-        "data-theme",
-        savedTheme === "dark" ? "dark" : "light"
-      );
-    } catch (error) {
-      document.documentElement.setAttribute("data-theme", "light");
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #102B4E;
+      --text: #172B43;
+      --muted: #586B80;
+      --blue: #55B8E8;
+      --green: #16834A;
+      --orange: #F28C28;
+      --line: #DCE4EC;
+      --container: 1100px;
     }
-  })();
-</script>
 
-<link rel="stylesheet" href="../assets/css/theme.css">
-<script src="../assets/js/theme.js" defer></script>
+    * { box-sizing: border-box; }
 
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(var(--container), 90%);
+      margin-inline: auto;
+    }
+
+    header {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+      background: #fff;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .logo { font-weight: 800; color: #102B4E; }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .nav-back {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .hero { padding: 76px 0 48px; }
+
+    .eyebrow, .label {
+      color: var(--green);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    h1 {
+      color: #102B4E;
+      font-size: clamp(38px, 6vw, 62px);
+      line-height: 1.08;
+      letter-spacing: -2px;
+      max-width: 850px;
+      margin: 18px 0;
+    }
+
+    h2 {
+      color: #102B4E;
+      font-size: clamp(25px, 4vw, 36px);
+      line-height: 1.2;
+      letter-spacing: -.8px;
+      margin: 10px 0 16px;
+    }
+
+    h3 { font-size: 19px; margin: 0 0 10px; }
+
+    p { color: var(--muted); }
+
+    .lead {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 820px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 22px;
+    }
+
+    .meta span {
+      font-size: 12px;
+      color: #315D78;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 11px;
+    }
+
+    section {
+      padding: 42px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .content { max-width: 850px; }
+
+    ul { color: var(--muted); padding-left: 22px; }
+
+    li { margin-bottom: 10px; }
+
+    .note {
+      padding: 18px 20px;
+      background: #FFF2E5;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 9px 9px 0;
+      color: #70431F;
+    }
+
+    .note strong { color: #70431F; }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 16px;
+      padding: 12px 18px;
+      background: var(--green);
+      color: #fff;
+      border-radius: 7px;
+      font-weight: 700;
+      font-size: 14px;
+      transition: opacity .2s ease;
+    }
+
+    .button:hover { opacity: .88; }
+
+    .button.secondary {
+      background: #fff;
+      color: var(--green);
+      border: 1px solid var(--green);
+      margin-left: 8px;
+    }
+
+    .workflow-intro {
+      max-width: 800px;
+      margin-bottom: 24px;
+    }
+
+    .workflow-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .workflow-card {
+      min-height: 235px;
+      padding: 24px;
+      background: #102B4E;
+      color: #fff;
+      border: 1px solid #DCE4EC;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(16,43,78,.08);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .workflow-icon {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      background: #173B63;
+      border: 1px solid #55B8E8;
+      border-radius: 10px;
+      color: #73C9F0;
+      font-size: 23px;
+      margin-bottom: 18px;
+    }
+
+    .workflow-number {
+      color: #73C9F0;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .workflow-card h3 {
+      color: #fff;
+      margin: 5px 0 8px;
+    }
+
+    .workflow-card p {
+      color: #DCEBFA;
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .workflow-tag {
+      display: inline-block;
+      align-self: flex-start;
+      margin-top: 18px;
+      padding: 5px 10px;
+      border: 1px solid #7892AC;
+      border-radius: 999px;
+      color: #DCEBFA;
+      font-size: 11px;
+    }
+
+    .download-panel {
+      padding: 28px;
+      background: #102B4E;
+      border: 1px solid #55B8E8;
+      border-radius: 12px;
+      color: #fff;
+    }
+
+    .download-panel h3 { color: #fff; }
+
+    .download-panel p { color: #DCEBFA; }
+
+    .download-panel .button {
+      background: #73C9A0;
+      color: #102B4E;
+    }
+
+    .download-meta {
+      font-size: 12px;
+      color: #DCEBFA;
+      margin-top: 12px;
+    }
+
+    footer {
+      margin-top: 45px;
+      padding: 25px 0;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 680px) {
+      .container { width: 88%; }
+      .hero { padding: 52px 0 35px; }
+      .lead { font-size: 16px; }
+      .workflow-grid { grid-template-columns: 1fr; }
+      .nav-actions { gap: 10px; }
+      .nav-back { font-size: 12px; }
+      .button.secondary {
+        margin-left: 0;
+        margin-top: 10px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+
+  <!-- Portfolio Theme System -->
+  <script>
+    (function () {
+      try {
+        const savedTheme = localStorage.getItem("olatayo-portfolio-theme");
+        document.documentElement.setAttribute(
+          "data-theme",
+          savedTheme === "dark" ? "dark" : "light"
+        );
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="../assets/css/theme.css">
+  <script src="../assets/js/theme.js" defer></script>
 </head>
+
 <body>
+
 <header>
   <div class="container">
     <nav>
       <a class="logo" href="../index.html">Olatayo Jetawo.</a>
-      <div style="display:flex;align-items:center;gap:18px;">
+
+      <div class="nav-actions">
         <a class="nav-back" href="../index.html#work">← Back to selected work</a>
         <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
           🌙 Dark
@@ -75,11 +313,253 @@ footer{background:#FFFFFF!important;border-top:1px solid #DCE4EC!important}
     </nav>
   </div>
 </header>
-<main class="container"><div class="hero"><div class="eyebrow">Featured AI product · ChatGPT plugin · SME credit risk</div><h1>Turning complex SME credit evidence into structured analyst insight.</h1><p class="lead">An AI-powered SME credit analysis assistant built within ChatGPT to help credit analysts review application documents, analyse financial and bank transaction data, assess repayment capacity, check supplied policy requirements and prepare evidence-led draft credit memos.</p><div class="meta"><span>AI / LLM product</span><span>ChatGPT plugin</span><span>Credit risk operations</span><span>Human-in-the-loop</span></div></div><section><div class="content"><div class="label">The problem</div><h2>SME credit reviews require analysts to connect evidence across multiple documents.</h2><p>Credit analysts may need to review borrower profiles, management accounts, financial statements, bank transaction data and applicable policy requirements. The challenge is not simply extracting information; it is reconciling sources, identifying gaps, assessing cash-flow evidence and producing a defensible assessment trail.</p><p>The assistant was designed to support this analytical workflow while keeping the human credit analyst responsible for validation and decisions.</p></div></section>
-<section><div class="content"><div class="label">Product solution</div><h2>An evidence-led workflow inside ChatGPT.</h2><p>The SME Credit Analysis Assistant is a ChatGPT plugin that supports a structured review of SME loan applications and supporting documents. It works from the files supplied for the assessment and produces draft analysis for human review.</p><ul><li><strong>Document intake and completeness:</strong> identify the borrower, facility request, documents received, periods covered and missing or incomplete evidence.</li><li><strong>Financial analysis:</strong> review financial statements and management accounts, calculate ratios only when the required inputs are available, and show formulas, sources and assumptions.</li><li><strong>Bank transaction analysis:</strong> analyse activity by month and distinguish likely trading receipts from possible internal transfers, reversals and other credits requiring verification.</li><li><strong>Revenue reconciliation:</strong> compare bank activity with management-account revenue and explain timing, classification and evidence limitations.</li><li><strong>Repayment capacity:</strong> assess cash-flow evidence and calculate DSCR only when defensible cash-flow and debt-service inputs are available.</li><li><strong>Policy checks:</strong> compare findings against the supplied policy, identify outstanding evidence and avoid inventing thresholds.</li><li><strong>Draft credit memo:</strong> organise findings, risks, missing information and analyst questions into a structured report.</li></ul></div></section>
-<section><div class="content"><div class="label">Trust, safety and human oversight</div><h2>AI supports the analyst. It does not make the credit decision.</h2><p>The product is explicitly bounded as an analytical support tool. It must not approve, decline, price, restructure or recommend disbursement of a facility. Material findings should be traceable to source documents and relevant rows, transactions, periods or line items.</p><p>It separates facts, calculations, assumptions, hypotheses and items where the evidence is insufficient. It also avoids treating every bank credit as revenue, avoids labelling unusual activity as fraud without evidence, and states “Unable to conclude” when the supplied information does not support a reliable finding.</p><p class="note note-warning"><strong>Human-in-the-loop control:</strong> the output is a draft for credit analyst validation. Authorised people retain responsibility for all lending decisions.</p></div></section>
-<section><div class="content"><div class="label">Access and demonstration</div><h2>Explore the product case study</h2><p>This assistant was developed as a private ChatGPT plugin. A public, visitor-accessible launch URL is not currently available, so this portfolio page documents the product and its workflow rather than linking visitors to a private installation.</p><p>Once a shareable ChatGPT app/plugin link or an approved public demo is available, add it here. Do not use an internal <code>plugin://</code> invocation link as a public website URL.</p></div></section>
-<section><div class="label">Product walkthrough</div><h2>Inside the SME Credit Assistant</h2><p>Use genuine screenshots of the plugin experience here. Recommended sequence: plugin entry point, document checklist, evidence-led analysis, bank transaction review, and draft credit memo. Replace these placeholders with redacted screenshots as they become available.</p><div class="gallery"><div class="visual-placeholder"><strong>Plugin / assistant entry point</strong><span>Screenshot to be added</span></div><div class="visual-placeholder"><strong>Document checklist and intake</strong><span>Screenshot to be added</span></div><div class="visual-placeholder"><strong>Financial and bank analysis</strong><span>Screenshot to be added</span></div><div class="visual-placeholder"><strong>Draft credit assessment report</strong><span>Screenshot to be added</span></div></div></section>
-<section><div class="content"><div class="label">Product design principles</div><h2>Evidence before conclusions.</h2><ul><li>Use only the supplied application files and applicable policy materials.</li><li>Make material findings traceable to source evidence.</li><li>Show calculations, inputs, periods and assumptions transparently.</li><li>Do not silently reconcile discrepancies or invent missing facts.</li><li>Protect borrower and account information by minimising unnecessary personal data in outputs.</li><li>Flag suspicious or unusual activity for human investigation rather than asserting fraud.</li></ul></div></section>
-<section><div class="content"><div class="label">Product scope and limitations</div><h2>Designed as decision support, not autonomous underwriting.</h2><p>The assistant's analysis depends on the quality, completeness and readability of the files supplied. It cannot reliably conclude on matters for which evidence is missing, and its illustrative demonstration materials are not a substitute for an institution's approved credit policy. The product produces draft analytical outputs; it does not connect those outputs to an automated lending decision.</p></div></section></main>
-<footer><div class="container">© 2026 Olatayo Jetawo. Built with purpose.</div></footer></body></html>
+
+<main class="container">
+
+  <div class="hero">
+    <div class="eyebrow">Featured AI product · ChatGPT plugin · SME credit risk</div>
+
+    <h1>Turning complex SME credit evidence into structured analyst insight.</h1>
+
+    <p class="lead">
+      An AI-powered SME credit analysis assistant built within ChatGPT to help
+      credit analysts review application documents, analyse financial and bank
+      transaction data, assess repayment capacity, check supplied policy
+      requirements and prepare evidence-led draft credit assessments.
+    </p>
+
+    <div class="meta">
+      <span>AI / LLM product</span>
+      <span>ChatGPT plugin</span>
+      <span>Credit risk operations</span>
+      <span>Human-in-the-loop</span>
+    </div>
+  </div>
+
+  <section>
+    <div class="content">
+      <div class="label">The problem</div>
+
+      <h2>SME credit reviews require analysts to connect evidence across multiple documents.</h2>
+
+      <p>
+        Credit analysts may need to review borrower profiles, management accounts,
+        financial statements, bank transaction data and applicable policy
+        requirements. The challenge is not simply extracting information; it is
+        reconciling sources, identifying gaps, assessing cash-flow evidence and
+        producing a defensible assessment trail.
+      </p>
+
+      <p>
+        The assistant was designed to support this analytical workflow while
+        keeping the human credit analyst responsible for validation and decisions.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="content">
+      <div class="label">Product solution</div>
+
+      <h2>An evidence-led workflow inside ChatGPT.</h2>
+
+      <p>
+        The SME Credit Analysis Assistant supports a structured review of SME
+        loan applications and supporting documents. It works from the files
+        supplied for the assessment and produces draft analysis for human review.
+      </p>
+
+      <ul>
+        <li><strong>Document intake and completeness:</strong> identify the borrower, facility request, documents received, periods covered and missing or incomplete evidence.</li>
+        <li><strong>Financial analysis:</strong> review financial statements and management accounts, calculating ratios only when the required inputs are available.</li>
+        <li><strong>Bank transaction analysis:</strong> analyse activity and distinguish likely trading receipts from possible internal transfers, reversals and other credits requiring verification.</li>
+        <li><strong>Revenue reconciliation:</strong> compare bank activity with management-account revenue and identify timing, classification and evidence limitations.</li>
+        <li><strong>Repayment capacity:</strong> assess cash-flow evidence and calculate DSCR only when defensible cash-flow and debt-service inputs are available.</li>
+        <li><strong>Policy checks:</strong> compare findings against supplied policy and avoid inventing thresholds.</li>
+        <li><strong>Draft credit assessment:</strong> organise findings, risks, missing information and analyst questions into a structured report.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="workflow-intro">
+      <div class="label">Product walkthrough</div>
+
+      <h2>Inside the SME Credit Assistant</h2>
+
+      <p>
+        The following panels illustrate the four stages of the product workflow.
+        They are conceptual representations of the assistant's capabilities,
+        not screenshots of the live ChatGPT interface.
+      </p>
+    </div>
+
+    <div class="workflow-grid">
+
+      <article class="workflow-card">
+        <div>
+          <div class="workflow-icon" aria-hidden="true">▤</div>
+          <div class="workflow-number">01 · Document intake</div>
+          <h3>Application completeness</h3>
+          <p>
+            Identify documents received, reporting periods, missing evidence
+            and outstanding information required for the review.
+          </p>
+        </div>
+        <span class="workflow-tag">Document checklist</span>
+      </article>
+
+      <article class="workflow-card">
+        <div>
+          <div class="workflow-icon" aria-hidden="true">▥</div>
+          <div class="workflow-number">02 · Financial analysis</div>
+          <h3>Financial performance</h3>
+          <p>
+            Review financial statements, assess trends and calculate
+            supported financial ratios with transparent inputs.
+          </p>
+        </div>
+        <span class="workflow-tag">Evidence-led analysis</span>
+      </article>
+
+      <article class="workflow-card">
+        <div>
+          <div class="workflow-icon" aria-hidden="true">▦</div>
+          <div class="workflow-number">03 · Bank analysis</div>
+          <h3>Transaction review</h3>
+          <p>
+            Examine bank activity, identify potential internal transfers,
+            review inflows and outflows, and highlight reconciliation gaps.
+          </p>
+        </div>
+        <span class="workflow-tag">Cash-flow assessment</span>
+      </article>
+
+      <article class="workflow-card">
+        <div>
+          <div class="workflow-icon" aria-hidden="true">▧</div>
+          <div class="workflow-number">04 · Draft assessment</div>
+          <h3>Structured credit report</h3>
+          <p>
+            Consolidate supported findings, risk indicators, evidence gaps
+            and questions for the credit analyst.
+          </p>
+        </div>
+        <span class="workflow-tag">Human validation required</span>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="content">
+      <div class="label">Trust, safety and human oversight</div>
+
+      <h2>AI supports the analyst. It does not make the credit decision.</h2>
+
+      <p>
+        The product is explicitly bounded as an analytical support tool.
+        It must not approve, decline, price, restructure or recommend
+        disbursement of a facility. Material findings should be traceable
+        to source documents and relevant transactions, periods or line items.
+      </p>
+
+      <p>
+        It separates facts, calculations, assumptions, hypotheses and items
+        where the evidence is insufficient. It avoids treating every bank
+        credit as revenue or labelling unusual activity as fraud without
+        supporting evidence. It states "Unable to conclude" when the
+        supplied information does not support a reliable finding.
+      </p>
+
+      <p class="note">
+        <strong>Human-in-the-loop control:</strong>
+        All outputs are drafts for credit analyst validation.
+        Authorised people retain responsibility for lending decisions.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="content">
+      <div class="label">Access and product package</div>
+
+      <h2>Explore the SME Credit Analysis Assistant</h2>
+
+      <p>
+        The assistant was developed as a private ChatGPT plugin.
+        Its source package is available below for exploration.
+        Downloading the package does not automatically install or activate
+        the plugin in ChatGPT.
+      </p>
+
+      <div class="download-panel">
+        <h3>SME Credit Analysis Assistant</h3>
+
+        <p>
+          Version 1.1.1 · Plugin source package · TAR.GZ archive
+        </p>
+
+        <a
+          class="button"
+          href="../assets/downloads/sme-credit-analysis-assistant/SME-Credit-Analysis-Assistant-v1.1.1.tar.gz"
+          download
+        >
+          ↓ Download plugin source package
+        </a>
+
+        <div class="download-meta">
+          Author: Olatayo Jetawo ·
+          <a href="mailto:olatayojet@outlook.com">olatayojet@outlook.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="content">
+      <div class="label">Product design principles</div>
+
+      <h2>Evidence before conclusions.</h2>
+
+      <ul>
+        <li>Use supplied application files and applicable policy materials.</li>
+        <li>Make material findings traceable to source evidence.</li>
+        <li>Show calculations, inputs, periods and assumptions transparently.</li>
+        <li>Do not silently reconcile discrepancies or invent missing facts.</li>
+        <li>Protect borrower and account information by minimising unnecessary personal data in outputs.</li>
+        <li>Flag unusual activity for human investigation rather than asserting fraud.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="content">
+      <div class="label">Product scope and limitations</div>
+
+      <h2>Designed as decision support, not autonomous underwriting.</h2>
+
+      <p>
+        The assistant's analysis depends on the quality, completeness and
+        readability of the files supplied. It cannot reliably conclude on
+        matters for which evidence is missing. Policy assessments depend on
+        the approved policy materials supplied by the user.
+      </p>
+
+      <p>
+        The product produces draft analytical outputs. It does not connect
+        those outputs to an automated lending decision.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    © 2027 Olatayo Jetawo. Built with purpose.
+  </div>
+</footer>
+
+</body>
+</html>
