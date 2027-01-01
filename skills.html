@@ -1,0 +1,545 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Olatayo Jetawo's product leadership, business analysis, platform, fintech, analytics and delivery expertise.">
+  <title>Skills & Expertise | Olatayo Jetawo</title>
+
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <script src="assets/js/theme.js" defer></script>
+
+  <style>
+    :root {
+      --skills-bg: #f7f8fa;
+      --skills-card: #ffffff;
+      --skills-text: #172033;
+      --skills-muted: #667085;
+      --skills-border: #e5e7eb;
+      --skills-accent: #2563eb;
+      --skills-soft: #eff6ff;
+    }
+
+    html[data-theme="dark"] {
+      --skills-bg: #101827;
+      --skills-card: #182235;
+      --skills-text: #f3f4f6;
+      --skills-muted: #a7b0c0;
+      --skills-border: #303c50;
+      --skills-accent: #8ab4ff;
+      --skills-soft: #202f49;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--skills-bg);
+      color: var(--skills-text);
+      font-family: inherit;
+      line-height: 1.65;
+    }
+
+    .skills-container {
+      width: min(1100px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .skills-header {
+      border-bottom: 1px solid var(--skills-border);
+      background: var(--skills-card);
+    }
+
+    .skills-nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .skills-logo {
+      color: var(--skills-text);
+      text-decoration: none;
+      font-weight: 750;
+      font-size: 1.05rem;
+    }
+
+    .skills-back {
+      color: var(--skills-muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .skills-back:hover,
+    .skills-logo:hover {
+      color: var(--skills-accent);
+    }
+
+    .skills-hero {
+      padding: 76px 0 48px;
+      max-width: 800px;
+    }
+
+    .eyebrow {
+      color: var(--skills-accent);
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      font-size: 0.76rem;
+      font-weight: 750;
+      margin-bottom: 14px;
+    }
+
+    .skills-hero h1 {
+      font-size: clamp(2.3rem, 6vw, 4rem);
+      line-height: 1.12;
+      letter-spacing: -0.045em;
+      margin: 0 0 22px;
+    }
+
+    .skills-hero p {
+      color: var(--skills-muted);
+      font-size: 1.08rem;
+      max-width: 720px;
+      margin: 0;
+    }
+
+    .section-heading {
+      margin: 0 0 24px;
+    }
+
+    .section-heading h2 {
+      font-size: 1.65rem;
+      letter-spacing: -0.025em;
+      margin: 0 0 7px;
+    }
+
+    .section-heading p {
+      color: var(--skills-muted);
+      margin: 0;
+    }
+
+    .expertise-section {
+      padding: 18px 0 65px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .skill-card {
+      background: var(--skills-card);
+      border: 1px solid var(--skills-border);
+      border-radius: 16px;
+      padding: 26px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--skills-accent);
+    }
+
+    .skill-number {
+      color: var(--skills-accent);
+      font-size: 0.78rem;
+      font-weight: 750;
+      letter-spacing: 0.1em;
+      margin-bottom: 13px;
+    }
+
+    .skill-card h3 {
+      font-size: 1.15rem;
+      margin: 0 0 12px;
+    }
+
+    .skill-card p {
+      color: var(--skills-muted);
+      font-size: 0.94rem;
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    .tools-section {
+      padding: 0 0 68px;
+    }
+
+    .tools-panel {
+      background: var(--skills-card);
+      border: 1px solid var(--skills-border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    .tool-group + .tool-group {
+      border-top: 1px solid var(--skills-border);
+      margin-top: 22px;
+      padding-top: 22px;
+    }
+
+    .tool-group h3 {
+      font-size: 0.98rem;
+      margin: 0 0 13px;
+    }
+
+    .tool-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .tool-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 12px;
+      border-radius: 7px;
+      background: var(--skills-soft);
+      color: var(--skills-text);
+      font-size: 0.85rem;
+      font-weight: 550;
+    }
+
+    .impact-section {
+      padding: 0 0 75px;
+    }
+
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .impact-card {
+      background: var(--skills-card);
+      border: 1px solid var(--skills-border);
+      border-radius: 16px;
+      padding: 25px;
+    }
+
+    .impact-number {
+      display: block;
+      color: var(--skills-accent);
+      font-size: 2.35rem;
+      font-weight: 800;
+      letter-spacing: -0.05em;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .impact-card p {
+      color: var(--skills-muted);
+      font-size: 0.91rem;
+      margin: 0;
+    }
+
+    .closing-section {
+      background: var(--skills-card);
+      border-top: 1px solid var(--skills-border);
+      padding: 45px 0;
+    }
+
+    .closing-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .closing-content h2 {
+      font-size: 1.45rem;
+      margin: 0 0 7px;
+    }
+
+    .closing-content p {
+      color: var(--skills-muted);
+      margin: 0;
+    }
+
+    .closing-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .closing-link {
+      display: inline-block;
+      padding: 11px 17px;
+      border: 1px solid var(--skills-border);
+      border-radius: 8px;
+      color: var(--skills-text);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 650;
+    }
+
+    .closing-link.primary {
+      background: var(--skills-accent);
+      color: #ffffff;
+      border-color: var(--skills-accent);
+    }
+
+    .skills-footer {
+      padding: 22px 0;
+      border-top: 1px solid var(--skills-border);
+      color: var(--skills-muted);
+      font-size: 0.84rem;
+    }
+
+    @media (max-width: 720px) {
+      .skills-hero {
+        padding: 55px 0 38px;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .impact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .closing-content {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .skills-container {
+        width: min(100% - 28px, 1100px);
+      }
+
+      .skill-card,
+      .tools-panel,
+      .impact-card {
+        padding: 21px;
+      }
+
+      .skills-nav {
+        min-height: 66px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="skills-header">
+    <div class="skills-container skills-nav">
+      <a href="index.html" class="skills-logo">Olatayo Jetawo.</a>
+      <a href="index.html#work" class="skills-back">← Back to Portfolio</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="skills-container skills-hero">
+      <div class="eyebrow">Capabilities & Expertise</div>
+      <h1>Strategy. Systems. Execution. Measurable impact.</h1>
+      <p>
+        I bring together product leadership, business analysis, technical
+        understanding and data-informed decision-making to turn complex
+        business challenges into scalable products, platforms and operational
+        improvements.
+      </p>
+    </section>
+
+    <section class="skills-container expertise-section">
+      <div class="section-heading">
+        <h2>Core areas of expertise</h2>
+        <p>The capabilities I apply across product strategy, transformation and delivery.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <article class="skill-card">
+          <div class="skill-number">01 / PRODUCT LEADERSHIP</div>
+          <h3>Product Strategy & Discovery</h3>
+          <p>
+            Product strategy and vision, roadmap development, 0→1 product
+            development, user discovery, prioritisation, hypothesis definition
+            and validation, product operations, product-market fit assessment,
+            go-to-market planning and executive communication.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-number">02 / BUSINESS & SOLUTION DESIGN</div>
+          <h3>Business Analysis & Consulting</h3>
+          <p>
+            Requirements elicitation, BRDs, SRS, PRDs, epics, user stories,
+            use cases, acceptance criteria, UML and BPMN process modelling,
+            gap and impact analysis, solution design and process optimisation.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-number">03 / PLATFORM & TECHNOLOGY</div>
+          <h3>Platform & Technical Product Management</h3>
+          <p>
+            API strategy, RESTful APIs, system and partner integrations,
+            OpenAPI/Swagger, JSON and XML, API testing and validation,
+            data flows, consistency and traceability, dependency management,
+            scalability, reliability and systems thinking.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-number">04 / DATA & GROWTH</div>
+          <h3>Analytics, Growth & Experimentation</h3>
+          <p>
+            Product metrics and OKRs, funnel analysis, cohort and retention
+            analysis, event tracking, behavioural analytics, product KPIs,
+            A/B testing, SQL, dashboard reporting and data-driven decision-making.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-number">05 / FINANCIAL SERVICES</div>
+          <h3>Fintech, Risk & Compliance</h3>
+          <p>
+            Embedded finance, payments, lending, financial institution
+            integrations, wallet and virtual-account capabilities, PCI-PTS
+            requirements, KYC/KYB workflows, security, regulatory alignment
+            and product governance.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-number">06 / DELIVERY & LEADERSHIP</div>
+          <h3>Product Delivery & Team Leadership</h3>
+          <p>
+            Cross-functional leadership, stakeholder management, Agile/Scrum,
+            backlog management, sprint planning, release planning, dependency
+            and risk management, product governance, QA/UAT, mentoring and
+            continuous improvement.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="skills-container tools-section">
+      <div class="section-heading">
+        <h2>Tools & technologies</h2>
+        <p>Platforms and methods used to support analysis, collaboration and delivery.</p>
+      </div>
+
+      <div class="tools-panel">
+
+        <div class="tool-group">
+          <h3>Product, Design & Collaboration</h3>
+          <div class="tool-tags">
+            <span class="tool-tag">Jira</span>
+            <span class="tool-tag">Confluence</span>
+            <span class="tool-tag">Figma Make</span>
+            <span class="tool-tag">Miro</span>
+            <span class="tool-tag">GitLab</span>
+          </div>
+        </div>
+
+        <div class="tool-group">
+          <h3>Analytics & Data</h3>
+          <div class="tool-tags">
+            <span class="tool-tag">SQL</span>
+            <span class="tool-tag">Power BI</span>
+            <span class="tool-tag">Mixpanel</span>
+            <span class="tool-tag">PostHog</span>
+            <span class="tool-tag">App Store Analytics</span>
+          </div>
+        </div>
+
+        <div class="tool-group">
+          <h3>Technical & Documentation</h3>
+          <div class="tool-tags">
+            <span class="tool-tag">REST APIs</span>
+            <span class="tool-tag">OpenAPI / Swagger</span>
+            <span class="tool-tag">JSON</span>
+            <span class="tool-tag">XML</span>
+            <span class="tool-tag">UML</span>
+            <span class="tool-tag">BPMN</span>
+          </div>
+        </div>
+
+        <div class="tool-group">
+          <h3>Delivery Practices</h3>
+          <div class="tool-tags">
+            <span class="tool-tag">Agile</span>
+            <span class="tool-tag">Scrum</span>
+            <span class="tool-tag">Sprint Planning</span>
+            <span class="tool-tag">Backlog Management</span>
+            <span class="tool-tag">Release Management</span>
+            <span class="tool-tag">QA / UAT</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="skills-container impact-section">
+      <div class="section-heading">
+        <h2>Capabilities translated into outcomes</h2>
+        <p>Selected examples of measurable delivery impact across my work.</p>
+      </div>
+
+      <div class="impact-grid">
+
+        <article class="impact-card">
+          <span class="impact-number">25%</span>
+          <p>
+            Improvement in onboarding conversion following a journey redesign
+            informed by funnel analytics and customer behaviour.
+          </p>
+        </article>
+
+        <article class="impact-card">
+          <span class="impact-number">30%</span>
+          <p>
+            Reduction in presales turnaround through an AI-powered RFP
+            automation solution.
+          </p>
+        </article>
+
+        <article class="impact-card">
+          <span class="impact-number">60%</span>
+          <p>
+            Improvement in payment matching efficiency through better
+            reconciliation requirements and workflows.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <div class="skills-container closing-content">
+        <div>
+          <h2>Interested in working together?</h2>
+          <p>Let's connect around product strategy, platform transformation and meaningful business outcomes.</p>
+        </div>
+
+        <div class="closing-links">
+          <a class="closing-link primary" href="mailto:Olatayojet@outlook.com">
+            Get in touch
+          </a>
+          <a class="closing-link" href="assets/documents/Olatayo%20Jetawo%20-%20Resume.pdf" target="_blank" rel="noopener">
+            View Resume
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="skills-footer">
+    <div class="skills-container">
+      © 2027 Olatayo Jetawo. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
