@@ -36,4 +36,4 @@ The plugin is an analyst-support tool. It does not make automated lending decisi
 ## Author
 
 **Olatayo Jetawo**  
-Email: olatayojet@outlook.com
+Email: Olatayojet@outlook.com
